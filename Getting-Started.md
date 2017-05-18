@@ -7,7 +7,7 @@ The installation procedure is quite simple, after downloading the mrmc code from
 
 The code may be compiled using the compile script that is provided. To produce a plain, optimized version
 of the code, simply invoke the compile script without arguments. The compilation uses the Intel C++
-compiler when compiled on Frank, and the GNU g++ compiler when on Dvorak.
+compiler or the GNU g++ compiler.
 The script takes arguments that indicate conditional compiler directives to be used. Adding
 the timers argument creates a special version that outputs timing data on individual parts of the calculation.
 By default the script also applies a conditional compiler directive that selects the force field. The choices
