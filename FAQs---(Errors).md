@@ -1,3 +1,3 @@
-# 1 . Error in `./compile` -
+#### 1 . Error in `./compile` -
 
-## 2. Error in the input file -
+#### 2. Error in the input file -
