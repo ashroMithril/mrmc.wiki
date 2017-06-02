@@ -25,5 +25,8 @@ Is there a particular format of the sequence is supposed to be?
 <br>
 8. How is Avg Probability different from Acceptance rate? (Still not clear to me)
 <br>
-
+9. ./parameterize.it : error > mismatch in atom names in pdb and defs file?
+<br>
+10. Could not open file leaprc.ff99sb : not found.
+ 
 
